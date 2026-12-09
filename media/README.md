@@ -20,7 +20,3 @@ media/
 | `photos/06_Wifi_Portal.jpg` | Take Wifi credentials |
 | `videos/01_live_demo.mp4` | Live working Devise |
 
-**Before you upload**
-- Hide or crop anything personal: WiFi names and passwords, IP addresses in the browser address bar, your exact home or college location on the map (zoom out or move the marker), and API keys.
-- Keep each file under 25 MB if you upload through the GitHub website.
-- Compress a video on Mac: `ffmpeg -i input.mov -vcodec libx264 -crf 28 -vf scale=1280:-2 output.mp4`
