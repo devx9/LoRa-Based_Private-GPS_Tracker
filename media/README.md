@@ -4,7 +4,7 @@ Put photos, screenshots and videos of the working tracker here.
 
 ```
 media/
-├── photos/    real photos (JPG/PNG)
+├── photos/    real photos (JPEG/PNG)
 └── videos/    demo videos (MP4)
 ```
 
