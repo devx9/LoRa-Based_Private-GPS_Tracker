@@ -2,7 +2,7 @@
 
 A subscription-free GPS tracker that works **without a SIM card or mobile data**. A battery-friendly **sender unit** reads its location from a GPS module and transmits it every 3 seconds over **LoRa** radio. A **receiver unit** picks up the packets and hosts a **live map dashboard** on your own WiFi network, so you can follow one or more trackers in any browser.
 
-> **Note:** This repository is a project showcase (documentation, photos and videos). The source code is kept in a private repository and is available on request.
+> **Note:** This repository is a project showcase (documentation, photos and videos). The source code is kept in a private and is available on request.
 
 ---
 
